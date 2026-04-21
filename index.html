@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Markside 隐私政策</title>
+    <meta
+      name="description"
+      content="Markside Chrome 扩展程序隐私政策：本地存储、网站内容处理说明。"
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --fg: #1a1a1a;
+        --muted: #5c5c5c;
+        --bg: #fafafa;
+        --card: #fff;
+        --border: #e8e8e8;
+        --accent: #d85c8f;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --fg: #f0f0f0;
+          --muted: #a3a3a3;
+          --bg: #121212;
+          --card: #1e1e1e;
+          --border: #333;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family:
+          "Segoe UI",
+          system-ui,
+          -apple-system,
+          sans-serif;
+        font-size: 1rem;
+        line-height: 1.65;
+        color: var(--fg);
+        background: var(--bg);
+      }
+      .wrap {
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 2rem 1.25rem 4rem;
+      }
+      header {
+        margin-bottom: 2rem;
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid var(--border);
+      }
+      h1 {
+        font-size: 1.75rem;
+        font-weight: 700;
+        margin: 0 0 0.5rem;
+        letter-spacing: -0.02em;
+      }
+      .meta {
+        font-size: 0.9rem;
+        color: var(--muted);
+        margin: 0;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 1.25rem 1.35rem;
+        margin-bottom: 1.25rem;
+      }
+      h2 {
+        font-size: 1.1rem;
+        margin: 0 0 0.75rem;
+        color: var(--accent);
+      }
+      p {
+        margin: 0 0 0.85rem;
+      }
+      p:last-child {
+        margin-bottom: 0;
+      }
+      ul {
+        margin: 0 0 0.85rem;
+        padding-left: 1.25rem;
+      }
+      li {
+        margin-bottom: 0.35rem;
+      }
+      a {
+        color: var(--accent);
+      }
+      footer {
+        margin-top: 2.5rem;
+        padding-top: 1rem;
+        border-top: 1px solid var(--border);
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>Markside 隐私政策</h1>
+        <p class="meta">最后更新：2026 年 4 月 21 日</p>
+      </header>
+
+      <div class="card">
+        <p>
+          本政策适用于浏览器扩展程序 <strong>Markside</strong>（「本扩展」）。使用本扩展即表示您已阅读并理解本政策。若您不同意，请停止使用本扩展。
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>我们处理哪些信息</h2>
+        <p>在您主动使用本扩展功能（例如选中文字、添加或管理标记）时，本扩展可能处理以下类型的信息：</p>
+        <ul>
+          <li>您在网页中<strong>选中的文本片段</strong>；</li>
+          <li>与该标记相关的<strong>页面信息</strong>，例如页面标题、页面地址（URL），以及用于在页面内定位原文的技术信息；</li>
+          <li>您为标记填写的<strong>备注</strong>、<strong>完成状态</strong>等由您在本扩展界面中输入或选择的数据。</li>
+        </ul>
+        <p>
+          上述内容在 Chrome 网上应用店数据披露中可归为「网站内容」类。本扩展<strong>不会</strong>要求您注册账号，也<strong>不会</strong>主动收集您的姓名、邮寄地址、身份证件、银行卡号、密码等身份验证或财务信息。
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>信息存储在哪里</h2>
+        <p>
+          上述数据保存在您本机浏览器的扩展本地存储（<code>chrome.storage.local</code>）中，用于向您提供「稍后查」清单、侧边栏展示、复制片段、回到原文与标记状态同步等功能。
+        </p>
+        <p>
+          <strong>本扩展不会将您的标记内容上传至开发者运营的服务器。</strong>除非您另行使用其他会联网的浏览器功能或第三方服务（与本扩展无直接关系），相关数据默认仅保留在您的设备上。
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>本扩展在哪些网站上运行</h2>
+        <p>
+          本扩展仅在您安装的清单（manifest）所声明的特定 AI 对话类网站域名上注入功能，用于划词标记与页面内交互，<strong>不会在任意网站上普遍读取网页</strong>。具体域名以本扩展在商店中公示的权限范围及随版本更新的清单为准。
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>数据用途与共享</h2>
+        <p>
+          我们使用上述信息仅为提供本扩展描述的功能。我们不会出售您的标记数据，不会将此类数据用于投放广告画像（按当前产品设计）。若未来功能发生重大变化（例如增加可选云同步），我们将更新本政策并在 Chrome 网上应用店更新相应数据披露。
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>您的选择与数据删除</h2>
+        <p>
+          您可通过本扩展界面删除单条标记或自行管理清单。您也可在浏览器中移除本扩展或清除扩展存储数据；<strong>这可能导致本地保存的标记不可恢复</strong>，请自行备份重要内容。
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>儿童</h2>
+        <p>本扩展并非面向儿童专门设计。若您为未成年人，请在监护人指导下使用。</p>
+      </div>
+
+      <div class="card">
+        <h2>政策变更</h2>
+        <p>我们可能适时修订本政策。重大变更时，我们会通过更新本页面及/或商店说明等方式提示。请定期查阅本页顶部的「最后更新」日期。</p>
+      </div>
+
+      <div class="card">
+        <h2>联系我们</h2>
+        <p>
+          如对本政策或本扩展的数据处理有疑问，请通过 <strong>Chrome 网上应用店</strong> 中本扩展商品页提供的支持或反馈入口联系开发者。
+        </p>
+        <!-- 可选：取消下一行注释并填写邮箱 -->
+        <!-- <p>电子邮件：<a href="mailto:你的邮箱@example.com">你的邮箱@example.com</a></p> -->
+      </div>
+
+      <footer>
+        <p>Markside</p>
+      </footer>
+    </div>
+  </body>
+</html>
